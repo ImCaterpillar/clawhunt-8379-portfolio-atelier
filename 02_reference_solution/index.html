@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>沈聿白 · 声音装置与生成声景作品集</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#works">跳至作品列表</a>
+  <header class="site-header" id="top">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <div class="brand-name">沈聿白 <span>SHEN YUBAI</span></div>
+        <div class="brand-sub">声音装置 · 生成声景 · 空间交互</div>
+      </div>
+    </div>
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <a href="#works">作品档案</a>
+      <a href="#about">关于创作</a>
+      <a href="#contact">驻留与委托</a>
+    </nav>
+    <div class="header-actions">
+      <button id="shortlist-btn" class="pill-btn" type="button" aria-label="打开收藏短名单">
+        短名单 <span id="shortlist-count" class="badge">0</span>
+      </button>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="切换深浅色主题">◐</button>
+      <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="打开菜单">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">PORTFOLIO ARCHIVE · 2021—2026</p>
+        <h1 id="hero-title">让空间<br /><em>听见</em>自身。</h1>
+        <p class="hero-lead">独立声音艺术家与交互装置创作者。以建筑声学、传感网络与算法作曲为媒介，为美术馆、城市公共空间与舞台构建可被身体感知的声场。</p>
+        <div class="hero-stats" aria-label="创作统计">
+          <div><strong id="stat-total">12</strong><span>精选作品</span></div>
+          <div><strong>6</strong><span>国家与城市巡展</span></div>
+          <div><strong id="stat-venues">31</strong><span>累计展出场馆</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 520 460" class="hero-svg">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#e07a5f" stop-opacity="0.55"/>
+              <stop offset="100%" stop-color="#e07a5f" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="260" cy="230" r="210" fill="url(#glow)"/>
+          <g fill="none" stroke="currentColor" stroke-width="1.4" opacity="0.85">
+            <circle cx="260" cy="230" r="60"/>
+            <ellipse cx="260" cy="230" rx="120" ry="60"/>
+            <ellipse cx="260" cy="230" rx="175" ry="60" transform="rotate(30 260 230)"/>
+            <ellipse cx="260" cy="230" rx="175" ry="60" transform="rotate(-30 260 230)"/>
+            <ellipse cx="260" cy="230" rx="205" ry="95" transform="rotate(62 260 230)"/>
+            <ellipse cx="260" cy="230" rx="205" ry="95" transform="rotate(-62 260 230)"/>
+          </g>
+          <circle cx="260" cy="230" r="9" fill="#e07a5f"/>
+        </svg>
+        <div class="hero-caption">声学场域示意 · 谐波干涉图 07</div>
+      </div>
+    </section>
+
+    <section class="works-section" id="works" aria-labelledby="works-heading">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">SELECTED WORKS</p>
+          <h2 id="works-heading">作品档案</h2>
+        </div>
+        <p id="result-count" class="result-count" aria-live="polite">显示 12 / 12 件作品</p>
+      </div>
+
+      <div class="toolbar" role="search" aria-label="作品筛选工具栏">
+        <div class="search-wrap">
+          <input id="search-input" type="search" placeholder="搜索作品名、场馆、材质或关键词…" aria-label="搜索作品" />
+        </div>
+        <label class="select-wrap">年份
+          <select id="year-select" aria-label="按年份筛选">
+            <option value="all">全部年份</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+          </select>
+        </label>
+        <label class="sort-wrap">排序
+          <select id="sort-select" aria-label="排序方式">
+            <option value="year-desc">年份从新到旧</option>
+            <option value="year-asc">年份从旧到新</option>
+            <option value="title">名称拼音/字母</option>
+          </select>
+        </label>
+        <button id="reset-filters" class="ghost-btn" type="button">重置筛选</button>
+      </div>
+      <div id="category-filters" class="category-filters" role="group" aria-label="按媒介类别筛选">
+        <button type="button" class="chip active" data-category="all" aria-pressed="true">全部</button>
+        <button type="button" class="chip" data-category="声音装置" aria-pressed="false">声音装置</button>
+        <button type="button" class="chip" data-category="空间交互" aria-pressed="false">空间交互</button>
+        <button type="button" class="chip" data-category="生成声景" aria-pressed="false">生成声景</button>
+      </div>
+
+      <div id="active-tags" class="active-tags" aria-label="热门标签快速筛选"></div>
+      <div id="project-grid" class="project-grid" data-count="12"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <h3>没有符合条件的作品</h3>
+        <p>请尝试减少筛选条件或清空关键词。</p>
+        <button type="button" class="ghost-btn" id="empty-reset">清空筛选</button>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div>
+        <p class="eyebrow">PRACTICE &amp; METHOD</p>
+        <h2 id="about-heading">在物理空间与计算之间调音</h2>
+      </div>
+      <div class="about-body">
+        <p>沈聿白（1993 年生），独立声音装置与生成艺术家，现工作、生活于上海。创作聚焦于“不可见能量的可视化聆听”：潮汐、季风、地铁振动与人群密度被转译为实时声场。</p>
+        <p>工作室工作流涵盖声学测量、嵌入式传感（FPGA / 压电与毫米波雷达）、Max/MSP 与 SuperCollider 实时系统，以及与建筑师、展陈设计师协作的空间声压级评估。</p>
+        <ul class="capability-list">
+          <li>多声道声场设计（Ambisonics / Wave Field Synthesis）</li>
+          <li>定制硬件原型与传感器数据映射</li>
+          <li>美术馆级展陈技术规范与驻留制作</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div>
+        <p class="eyebrow">COMMISSION &amp; RESIDENCY</p>
+        <h2 id="contact-heading">预约交流或委托洽谈</h2>
+        <p>请留下展览档期、空间规模与项目设想。表单将在本地完成格式校验并生成委托编号（演示环境不会向外部发送数据）。</p>
+      </div>
+      <form id="contact-form" class="contact-form" novalidate>
+        <label>姓名或机构联系人
+          <input id="cf-name" name="name" type="text" required placeholder="例如：林策展 / 某美术馆" />
+          <span class="field-error" id="err-name"></span>
+        </label>
+        <label>电子邮箱
+          <input id="cf-email" name="email" type="email" required placeholder="name@institution.org" />
+          <span class="field-error" id="err-email"></span>
+        </label>
+        <label>意向合作类型
+          <select id="cf-type" name="type">
+            <option value="展览委托">展览委托</option>
+            <option value="艺术节驻留">艺术节驻留</option>
+            <option value="作品借展">作品借展</option>
+            <option value="媒体采访">媒体采访</option>
+          </select>
+        </label>
+        <label>项目简述（至少 12 个字）
+          <textarea id="cf-message" name="message" rows="4" required placeholder="请简述空间条件、预期展期或观众规模…"></textarea>
+          <span class="field-error" id="err-message"></span>
+        </label>
+        <button type="submit" class="primary-btn">提交委托意向</button>
+        <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 沈聿白工作室 · 虚拟演示人设与原创素材</span>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="project-drawer" class="project-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden tabindex="-1">
+    <div class="drawer-top">
+      <span id="drawer-meta" class="eyebrow"></span>
+      <button id="drawer-close" class="icon-btn" type="button" aria-label="关闭详情">✕</button>
+    </div>
+    <div id="drawer-art" class="drawer-art"></div>
+    <h2 id="drawer-title"></h2>
+    <p id="drawer-en" class="drawer-en"></p>
+    <p id="drawer-summary" class="drawer-summary"></p>
+    <dl id="drawer-facts" class="drawer-facts"></dl>
+    <div class="drawer-specs">
+      <h3>技术参数</h3>
+      <table id="drawer-specs-table"></table>
+    </div>
+    <div class="drawer-actions">
+      <button id="drawer-fav" class="primary-btn" type="button">加入短名单</button>
+      <button id="drawer-play" class="ghost-btn" type="button" aria-pressed="false">▶ 试听声纹</button>
+    </div>
+    <p id="audio-status" class="audio-status" aria-live="polite"></p>
+  </aside>
+
+  <aside id="shortlist-panel" class="shortlist-panel" aria-label="收藏短名单" hidden>
+    <div class="panel-head">
+      <h2>策展短名单</h2>
+      <button id="shortlist-close" class="icon-btn" type="button" aria-label="关闭短名单">✕</button>
+    </div>
+    <p class="shortlist-hint">短名单已保存在本机浏览器（localStorage），刷新后自动恢复。</p>
+    <ul id="shortlist-items" class="shortlist-items"></ul>
+    <div class="panel-foot">
+      <button id="shortlist-clear" class="ghost-btn" type="button">清空短名单</button>
+    </div>
+  </aside>
+
+  <script src="data/bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

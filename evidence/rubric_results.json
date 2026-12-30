@@ -1,0 +1,157 @@
+{
+  "pid": 8379,
+  "all_pass": true,
+  "score": 100,
+  "max_score": 100,
+  "passed_count": 16,
+  "total_items": 16,
+  "duration_seconds": 7.05,
+  "items": [
+    {
+      "id": "V01",
+      "dim": "视觉",
+      "points": 6,
+      "desc": "暗色画廊基调与品牌强调色 (#121110 / #e07a5f)、首屏主标题与谐波 SVG 呈现",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "V02",
+      "dim": "视觉",
+      "points": 6,
+      "desc": "作品封面为本地程序化原创 SVG，12 张卡片全部渲染非空图形且无外部图片 URL",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "V03",
+      "dim": "视觉",
+      "points": 6,
+      "desc": "桌面端 1440x900 三列网格布局，无横向溢出，卡片间距与非重叠达标",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "V04",
+      "dim": "视觉",
+      "points": 6,
+      "desc": "移动端 390x844 单列自适应、无横向溢出，汉堡菜单可正常展开与收起",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "V05",
+      "dim": "视觉",
+      "points": 6,
+      "desc": "深浅色主题切换立即生效并持久化到 localStorage 与 data-theme 属性",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "F01",
+      "dim": "功能",
+      "points": 6,
+      "desc": "类别筛选（声音装置/空间交互/生成声景）与数据类别精确一致",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "F02",
+      "dim": "功能",
+      "points": 6,
+      "desc": "年份筛选 + 关键词搜索（含场馆/材质/英文）交集过滤正确，重置恢复 12 件",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "F03",
+      "dim": "功能",
+      "points": 6,
+      "desc": "热门标签与类别交叉筛选叠加生效，再次点击标签可取消",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "F04",
+      "dim": "功能",
+      "points": 6,
+      "desc": "点击卡片打开详情抽屉，完整渲染标题/材质/specs 参数表，试听声纹触发 Web Audio 状态变化",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "F05",
+      "dim": "功能",
+      "points": 6,
+      "desc": "Esc 关闭抽屉并归还焦点至触发元素，背景遮罩点击亦可关闭",
+      "pass": true,
+      "earned": 6
+    },
+    {
+      "id": "F06",
+      "dim": "功能",
+      "points": 8,
+      "desc": "策展短名单收藏/移除与 localStorage 持久化（页面刷新后数量与列表保持）",
+      "pass": true,
+      "earned": 8
+    },
+    {
+      "id": "F07",
+      "dim": "功能",
+      "points": 8,
+      "desc": "委托表单前端校验（短姓名/错误邮箱/短简述报错；合法输入返回 SYB- 预约编号）",
+      "pass": true,
+      "earned": 8
+    },
+    {
+      "id": "F08",
+      "dim": "功能",
+      "points": 9,
+      "desc": "源码零外部网络依赖（无 http(s) 外链脚本/样式/图片/字体），控制台无未捕获异常",
+      "pass": true,
+      "earned": 9
+    },
+    {
+      "id": "Q01",
+      "dim": "定量",
+      "points": 5,
+      "desc": "计数一致性：#result-count、卡片 DOM 数量、data-count 与 Python 独立过滤结果严格相等",
+      "pass": true,
+      "earned": 5
+    },
+    {
+      "id": "Q02",
+      "dim": "定量",
+      "points": 5,
+      "desc": "排序定量正确：年份降序默认排列（首卡 2026、末卡 2021）且切换升序后首末颠倒正确",
+      "pass": true,
+      "earned": 5
+    },
+    {
+      "id": "Q03",
+      "dim": "定量",
+      "points": 5,
+      "desc": "标签出现频次计数与 projects.json 真实统计一致（按钮显示 (n) 数值核对）",
+      "pass": true,
+      "earned": 5
+    }
+  ],
+  "notes": [
+    "PASS V01 — bg=rgb(18, 17, 16), hero_ok=True, circles=3",
+    "PASS V02 — cards=12, svg_paths=84, external_imgs=0",
+    "PASS V03 — horizontal_overflow=False, three_col_row=True",
+    "PASS F01 — category=声音装置 count=4",
+    "PASS Q01 — 2024=3/3, brass=1/1, multi=1/1",
+    "PASS F02 — data_ok=True, empty_state=True, after_reset=12",
+    "PASS Q02 — asc=2021..2026, desc_first=2026",
+    "PASS F03 — tag=城市记忆, cross=1/1",
+    "PASS Q03 — verified 8 tag frequency buttons",
+    "PASS F04 — title=潮汐回声室, rows=4, audio=True/True",
+    "PASS F05 — esc=True, restored_focus=p01, backdrop=True",
+    "PASS F06 — persisted=2, cleared=0",
+    "PASS V05 — theme1=light, persisted=light",
+    "PASS F07 — validation_errors_ok, success_code_in_msg=True",
+    "PASS V04 — mobile_overflow=False, stacked=True, menu_toggle=True",
+    "PASS F08 — external_refs=0, runtime_errors=0 ([])"
+  ]
+}

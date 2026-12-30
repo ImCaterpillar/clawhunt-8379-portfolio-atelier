@@ -1,0 +1,18 @@
+{
+  "pid": 8379,
+  "scenario": "个人作品集",
+  "task_type": "B1 Visual Coding 网站开发",
+  "difficulty": "medium",
+  "slug": "sound-art-portfolio-shen-yubai",
+  "one_liner": "虚构声音装置与生成声景艺术家“沈聿白”的暗夜画廊风作品集档案网站，含多维交叉筛选、抽屉详情与 Web Audio 声纹试听、localStorage 策展短名单。",
+  "persona_role": "声音装置与生成艺术家（非房产中介、非通用求职者简历）",
+  "distinguishing_features": [
+    "媒介主题为声音装置/空间交互/生成声景，作品封面按 seed 与 palette 程序化生成声纹 SVG",
+    "Web Audio API 实时合成声纹试听（非外链音频/视频播放）",
+    "策展短名单（收藏 shortlist）+ localStorage 持久化，模拟策展人选品工作流",
+    "类别+年份+关键词+热门标签四维 AND 交叉筛选与实时计数",
+    "详情抽屉焦点圈定（focus trap）+ Esc 关闭 + 焦点归还",
+    "12 件虚构作品数据 p01-p12，非房地产房源或通用简历条目"
+  ],
+  "distinct_from_orders": "区别于 #8626/#8625 的房产/中介业务后台与常见通用简历/Bootstrap 模板：本作品没有房源卡片、地图找房或匹配打分，核心领域模型是声场装置技术参数、声纹波形种子与策展短名单。"
+}

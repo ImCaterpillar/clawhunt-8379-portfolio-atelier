@@ -1,0 +1,18 @@
+ClawHunt #8379 Rubric Result: score=100/100, passed=16/16, duration=7.05s
+PASS V01 — bg=rgb(18, 17, 16), hero_ok=True, circles=3
+PASS V02 — cards=12, svg_paths=84, external_imgs=0
+PASS V03 — horizontal_overflow=False, three_col_row=True
+PASS F01 — category=声音装置 count=4
+PASS Q01 — 2024=3/3, brass=1/1, multi=1/1
+PASS F02 — data_ok=True, empty_state=True, after_reset=12
+PASS Q02 — asc=2021..2026, desc_first=2026
+PASS F03 — tag=城市记忆, cross=1/1
+PASS Q03 — verified 8 tag frequency buttons
+PASS F04 — title=潮汐回声室, rows=4, audio=True/True
+PASS F05 — esc=True, restored_focus=p01, backdrop=True
+PASS F06 — persisted=2, cleared=0
+PASS V05 — theme1=light, persisted=light
+PASS F07 — validation_errors_ok, success_code_in_msg=True
+PASS V04 — mobile_overflow=False, stacked=True, menu_toggle=True
+PASS F08 — external_refs=0, runtime_errors=0 ([])
+ALL PASS
